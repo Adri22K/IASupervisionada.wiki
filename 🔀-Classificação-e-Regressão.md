@@ -1,16 +1,21 @@
 # Classificação
 
-Na classificação, o modelo procura determinar a qual categoria um determinado dado pertence.
+### 📧 Exemplo de classificação
 
-Exemplos:
-E-mail
-  ↓
-Modelo
-  ↓
-┌──────────────┐
-│ Spam         │
-│ Não Spam     │
-└──────────────┘
+Um modelo recebe um e-mail e precisa determinar a qual categoria ele pertence.
+
+```text
+              📧 E-mail
+                  │
+                  ▼
+        🤖 Modelo de classificação
+                  │
+                  ▼
+          ┌───────┴───────┐
+          ▼               ▼
+       🟢 SPAM       🔵 NÃO SPAM
+
+```
 
 Outros exemplos:
 
