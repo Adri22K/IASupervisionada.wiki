@@ -1,29 +1,39 @@
-## 📚 Aprendizado Supervisionado
+# 📚 Aprendizado Supervisionado
 
-### 🏠 Projeto
+## 🏠 Início
 
 - [[Página Inicial]]
 
-### 📖 Conceitos
+---
+
+## 🤖 Conceitos
 
 - [[O que é Aprendizado Supervisionado]]
 - [[Classificação e Regressão]]
 - [[Como funciona o Aprendizado Supervisionado]]
 
-### 🌳 Algoritmo
+---
+
+## 🌳 Algoritmo
 
 - [[Árvore de Decisão]]
 
-### 💻 Prática
+---
+
+## 💻 Prática
 
 - [[Exemplo em Python]]
 - [[Avaliação do Modelo]]
 
-### ⚠️ Limitações
+---
+
+## ⚠️ Limitações
 
 - [[Limitações e Overfitting]]
 
-### 👥 Projeto
+---
+
+## 👥 Projeto
 
 - [[Integrantes]]
 - [[Desenvolvimento do Projeto]]
