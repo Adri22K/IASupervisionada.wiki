@@ -2,39 +2,39 @@
 
 ## 🏠 Início
 
-- [[Página Inicial]]
+- [[1. 🏠 Página Inicial]]
 
 ---
 
 ## 🤖 Conceitos
 
-- [[O que é Aprendizado Supervisionado]]
-- [[Classificação e Regressão]]
-- [[Como funciona o Aprendizado Supervisionado]]
+- [[2. 🤖 O que é Aprendizado Supervisionado?]]
+- [[3. 🔀 Classificação e Regressão]]
+- [[4. 🔄 Como funciona o Aprendizado Supervisionado?]]
 
 ---
 
 ## 🌳 Algoritmo
 
-- [[Árvore de Decisão]]
+- [[5. 🌳 Árvore de Decisão]]
 
 ---
 
 ## 💻 Prática
 
-- [[Exemplo em Python]]
-- [[Avaliação do Modelo]]
+- [[6. 💻 Exemplo em Python]]
+- [[8. 🧪 Avaliação do Modelo]]
 
 ---
 
 ## ⚠️ Limitações
 
-- [[Limitações e Overfitting]]
+- [[7. ⚠️ Limitações e Overfitting]]
 
 ---
 
 ## 👥 Projeto
 
-- [[Integrantes]]
-- [[Desenvolvimento do Projeto]]
-- [[Autorização e Privacidade]]
+- [[9. 👥 Integrantes]]
+- [[🔐 10. Autorização e Privacidade]]
+- [[🛠️ Desenvolvimento do Projeto]]
