@@ -23,3 +23,38 @@ Outros exemplos:
 * aprovado / reprovado;
 * cliente adimplente / inadimplente;
 * doença / ausência de doença.
+
+
+# 📈 Regressão
+
+Na regressão, o objetivo é prever um valor numérico.
+
+```text
+
+Exemplo:
+Características do imóvel
+          ↓
+        Modelo
+          ↓
+Preço estimado
+
+```
+
+Exemplos:
+
+* preço de um imóvel;
+* temperatura;
+* demanda;
+* consumo;
+* faturamento.
+
+# ⚖️ Comparação
+
+
+| Classificação	| Regressão |
+|--|--|
+| Resultado categórico	| Resultado numérico |
+| Classes |	Valores |
+| Spam / Não Spam |	Preço |
+| Fraude / Não Fraude |	Temperatura |
+| Aprovado / Reprovado	| Demanda |
