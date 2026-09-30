@@ -36,5 +36,5 @@
 ## 👥 Projeto
 
 - [[9. 👥 Integrantes]]
-- [[10.🔐 Autorização e Privacidade]]
+- [[10. 🔐 Autorização e Privacidade]]
 - [[11. 🛠️ Desenvolvimento do Projeto]]
